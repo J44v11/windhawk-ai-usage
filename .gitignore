@@ -1,0 +1,7 @@
+# Nunca subir credenciales
+config.json
+!config/config.example.json
+usage.json
+state.json
+*.log
+__pycache__/

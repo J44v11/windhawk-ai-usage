@@ -1,0 +1,10 @@
+{
+  "claude": {
+    "enabled": true,
+    "sessionKey": "PEGA_AQUI_TU_SESSIONKEY",
+    "orgId": ""
+  },
+  "antigravity": {
+    "enabled": true
+  }
+}
