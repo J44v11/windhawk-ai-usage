@@ -13,6 +13,8 @@
 /*
 # AI Usage en la barra de tareas
 
+![Panel en la barra de tareas](https://raw.githubusercontent.com/J44v11/windhawk-ai-usage/main/docs/captura.png)
+
 Muestra dos lineas compactas en la barra de tareas, por ejemplo:
 
     Claude 46% · 3h 50m
